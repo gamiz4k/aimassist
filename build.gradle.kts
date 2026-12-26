@@ -1,9 +1,4 @@
-cat >> gradle.properties <<'EOF'
-android.useAndroidX=true
-android.suppressUnsupportedCompileSdk=35
-org.gradle.jvmargs=-Xmx2048m
-EOF
-
-git add build.gradle.kts gradle.properties
-git commit -m "bump AGP to 8.6.0"
-git push
+plugins {
+    id("com.android.application") version "8.6.0" apply false
+    id("org.jetbrains.kotlin.android") version "2.0.0" apply false
+}
